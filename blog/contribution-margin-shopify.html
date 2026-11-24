@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- GA4 leaves out our own visits: local previews, and browsers opened once with ?internal=on (?internal=off undoes it) -->
+    <script>
+      (function () {
+        var own = location.hostname !== 'www.thatotheragency.co.uk';
+        try {
+          var q = /[?&]internal=(on|off)\b/.exec(location.search);
+          if (q && q[1] === 'on') localStorage.setItem('toa-internal', '1');
+          if (q && q[1] === 'off') localStorage.removeItem('toa-internal');
+          own = own || localStorage.getItem('toa-internal') === '1';
+        } catch (e) {}
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        if (own) gtag('set', { traffic_type: 'internal' });
+      })();
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZKD9WTJYR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-RZKD9WTJYR');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=6" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>Contribution Margin Shopify Per Order | That Other Agency</title>
+    <meta name="description" content="How to work out contribution margin per order on Shopify, with VAT, discounts, delivery, fees and returns included, plus a worked UK example in pounds." />
+    <link rel="canonical" href="https://www.thatotheragency.co.uk/blog/contribution-margin-shopify" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Contribution Margin Shopify Per Order | That Other Agency" />
+    <meta property="og:description" content="How to work out contribution margin per order on Shopify, with VAT, discounts, delivery, fees and returns included, plus a worked UK example in pounds." />
+    <meta property="og:url" content="https://www.thatotheragency.co.uk/blog/contribution-margin-shopify" />
+    <meta property="og:image" content="https://www.thatotheragency.co.uk/assets/blog/contribution-margin-shopify.png?v=20261124" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Contribution margin per order on Shopify: a worked UK example", "description": "How to work out contribution margin per order on Shopify, with VAT, discounts, delivery, fees and returns included, plus a worked UK example in pounds.", "datePublished": "2026-11-24", "dateModified": "2026-11-24", "author": {"@type": "Organization", "name": "That Other Agency", "url": "https://www.thatotheragency.co.uk/"}, "publisher": {"@type": "Organization", "name": "That Other Agency", "logo": {"@type": "ImageObject", "url": "https://www.thatotheragency.co.uk/assets/logo.svg"}}, "mainEntityOfPage": "https://www.thatotheragency.co.uk/blog/contribution-margin-shopify", "image": "https://www.thatotheragency.co.uk/assets/blog/contribution-margin-shopify.png?v=20261124"}</script>
+    <link rel="preload" href="/assets/fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles.css?v=20261025b" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/" aria-label="That Other Agency, home">that other agency<i>.</i></a>
+        <button class="menu-toggle" aria-controls="site-nav" type="button" aria-expanded="false" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="/services">Services</a>
+          <a href="/work">Work</a>
+          <a href="/that-other-dashboard">Apps</a>
+          <a href="/about">About</a>
+          <a class="nav-cta" href="/contact">Book a consultation</a>
+        </nav>
+        <a class="btn btn-primary header-cta" href="/contact">Book a consultation</a>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="reveal blog-post">
+        <div class="post-layout">
+          <article>
+            <p class="eyebrow">Dashboards</p>
+            <h1>Contribution margin per order on Shopify, <em>a worked UK example.</em></h1>
+            <p class="post-meta">Published 24 November 2026 · 6 min read</p>
+            <figure class="post-image">
+              <img src="../assets/blog/contribution-margin-shopify.png" width="1600" height="900" alt="Cover reading: What each order really leaves." />
+            </figure>
+
+            <p>
+              Revenue tells you how busy you were. Contribution margin tells you whether the busy was worth it. If you
+              have been looking for a plain way to work out contribution margin Shopify per order, this guide does it
+              line by line for a UK store, with VAT, a discount code, free delivery and returns all in the sum, using
+              a made up order in pounds.
+            </p>
+
+            <div class="insight-box">
+              The short answer: contribution margin per order = what the customer paid, minus VAT, minus every cost
+              that only happened because that order happened. That means product cost, packaging, pick and pack,
+              delivery you pay for, payment fees, a returns allowance and any app charged per order. Take ad spend off
+              as a separate, final step, so you can see the margin before and after marketing.
+            </div>
+
+            <h2 id="what">What contribution margin is, and why per order</h2>
+            <p>
+              Contribution margin is the money each sale leaves behind to pay for everything else: ads, wages, rent,
+              tools and, eventually, profit. It sits between gross margin, which only takes off the cost of the goods,
+              and net profit, which takes off everything.
+            </p>
+            <p>
+              Working it out per order, in pounds, is more useful than a percentage on its own. Delivery, packing and
+              part of the payment fee cost roughly the same whatever the basket size, so a small order and a large one
+              leave very different amounts behind even when the product margin is identical. A pound figure also lines
+              up directly with what you pay to win an order, which is the comparison that matters most.
+            </p>
+
+            <h2 id="inputs">Where to find each number</h2>
+            <ul>
+              <li><strong>What the customer paid.</strong> The order total in Shopify, after discounts. Use this, not the list price.</li>
+              <li><strong>VAT.</strong> Shopify records the tax on each order. If you are VAT registered, take it off: it was never your money.</li>
+              <li><strong>Product cost.</strong> The "Cost per item" field on each product in Shopify. Fill it in for every variant, including freight to get stock to you, or Shopify's profit reports will be wrong.</li>
+              <li><strong>Packaging and pick and pack.</strong> Your fulfilment partner's invoice divided by orders, or a fair figure for your own packing time.</li>
+              <li><strong>Delivery.</strong> What the courier charges you, less anything the customer paid for delivery (excluding VAT).</li>
+              <li><strong>Payment fees.</strong> Shown against each payout in Shopify Payments, or in your provider's statements. They are usually worked out on the full amount paid, VAT included.</li>
+              <li><strong>Returns.</strong> Refunds, return postage and stock you cannot sell again, as a share of sales over the last year.</li>
+            </ul>
+
+            <h2 id="example">The contribution margin Shopify per order sum, step by step</h2>
+            <p>
+              A made up VAT registered store sells two items at £30 each, VAT included. A new customer uses a 10%
+              welcome code and gets free delivery.
+            </p>
+            <ul>
+              <li><strong>Basket at full price:</strong> £60.00 including VAT</li>
+              <li><strong>After the 10% code:</strong> £54.00 paid</li>
+              <li><strong>Revenue excluding VAT:</strong> £54.00 ÷ 1.2 = £45.00</li>
+              <li><strong>Product cost:</strong> 2 × £8.00 = £16.00</li>
+              <li><strong>Packaging:</strong> £1.20</li>
+              <li><strong>Pick and pack:</strong> £2.00</li>
+              <li><strong>Courier:</strong> £3.80, all ours because delivery was free</li>
+              <li><strong>Payment fees:</strong> £1.30, worked out on the full £54</li>
+              <li><strong>Returns allowance:</strong> 4% of revenue, so £1.80</li>
+            </ul>
+            <ol>
+              <li><strong>Add up the order costs.</strong> £16.00 + £1.20 + £2.00 + £3.80 + £1.30 + £1.80 = £26.10.</li>
+              <li><strong>Take them off revenue.</strong> £45.00 − £26.10 = £18.90.</li>
+              <li><strong>As a share of revenue.</strong> £18.90 ÷ £45.00 = 42%.</li>
+            </ol>
+            <p>
+              So this order leaves £18.90 before marketing. Compare that with the figure people often quote from
+              product cost alone: £45 minus £16 is £29, or 64%. The gap of about £10 is delivery, packing, fees,
+              returns and the discount, and it is the gap that quietly turns busy months into thin ones.
+            </p>
+
+            <h2 id="after-ads">Then take off the cost of winning the order</h2>
+            <p>
+              Now subtract what it cost in ads to get this customer. If your
+              <a href="/blog/shopify-new-customer-cac">new customer CAC</a> is £22, this first order loses £3.10. That
+              is not automatically a problem. If customers come back and buy again at full price, the second order
+              carries no acquisition cost and the first one gets paid back. It is a problem if nobody checks how many
+              actually return, and how soon.
+            </p>
+            <p>
+              Some teams label these levels CM1, CM2 and CM3 (after product cost, after order costs, after marketing).
+              The labels vary between businesses, so agree what each one includes and write it down. The habit that
+              matters is keeping the before ads and after ads figures separate.
+            </p>
+
+            <h2 id="mistakes">Five mistakes that flatter the number</h2>
+            <ol>
+              <li><strong>Leaving VAT in revenue.</strong> On standard rated goods that overstates revenue by a fifth. Our post on <a href="/blog/roas-vat-uk-shopify">ROAS and VAT</a> covers why.</li>
+              <li><strong>Using list price, not price paid.</strong> Discount codes, bundles and sale prices all cut revenue without cutting costs.</li>
+              <li><strong>Forgetting free delivery.</strong> If the customer pays nothing for it, the whole courier charge is a cost of the order.</li>
+              <li><strong>Using one average for every order.</strong> A one item order and a three item order behave very differently. Work out a few typical baskets, not just the mean.</li>
+              <li><strong>Mixing in fixed costs.</strong> Rent, salaries and monthly app fees are real, but they belong below the line, not in the cost of each order.</li>
+            </ol>
+
+            <h2 id="levers">What moves it</h2>
+            <p>
+              Because delivery and packing are roughly fixed per order, a larger basket raises contribution margin per
+              order faster than it raises costs. That is why bundles and a free delivery threshold set just above
+              your typical basket are often worth testing. Smaller welcome discounts, cheaper packaging and a courier
+              review help too. Once you know the margin per order, break even is one more sum: our guide to
+              <a href="/blog/break-even-roas-uk">break even ROAS in the UK</a> turns it into the ROAS your ads need to beat.
+            </p>
+
+            <h2 id="ours">What we do on client dashboards</h2>
+            <p>
+              Every <a href="/performance-dashboard">custom dashboard</a> we build works out contribution margin from
+              each brand's own costs, on revenue excluding VAT, before and after ad spend, so the team sees what each
+              day's orders really left behind rather than just what they took. You can click around a working example
+              with made up data in our <a href="/demo">live dashboard demo</a>. If you want the same for your store,
+              every build starts with a consultation and a fixed quote.
+            </p>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <details>
+              <summary>Is contribution margin the same as gross margin?</summary>
+              <p>No. Gross margin usually takes off only the cost of the goods. Contribution margin also takes off the other costs each order brings, such as delivery, packing, payment fees and returns, so it is lower and closer to what you actually keep.</p>
+            </details>
+            <details>
+              <summary>Can Shopify show contribution margin on its own?</summary>
+              <p>Shopify's profit reports use the cost per item you enter, so they get you to gross profit. Delivery you pay couriers, fulfilment charges and returns usually live elsewhere, so most brands pull them together in a spreadsheet or a dashboard.</p>
+            </details>
+            <details>
+              <summary>Should I work it out per order or per product?</summary>
+              <p>Both are useful. Per product tells you which lines to push. Per order is what you compare with the cost of winning a customer, because delivery, packing and ad costs are paid per order, not per item.</p>
+            </details>
+
+            <div class="article-nav">
+              <a class="btn btn-ghost" href="/blog">Back to blog</a>
+              <a class="btn btn-primary" href="/contact">Book a consultation</a>
+            </div>
+          </article>
+
+          <aside class="toc">
+            <h2>On this page</h2>
+            <ol>
+              <li><a href="#what">What it is</a></li>
+              <li><a href="#inputs">Where to find each number</a></li>
+              <li><a href="#example">Step by step</a></li>
+              <li><a href="#after-ads">After ads</a></li>
+              <li><a href="#mistakes">Five mistakes</a></li>
+              <li><a href="#levers">What moves it</a></li>
+              <li><a href="#ours">Our dashboards</a></li>
+              <li><a href="#faq">FAQs</a></li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+      <section class="closing-cta"><p class="eyebrow">Want a second pair of eyes?</p><h2>We’ll look at it <span>with you.</span></h2><p>Book a consultation and we’ll go through your site, ads and numbers together.</p><a class="btn btn-primary" href="/contact">Book a consultation <span aria-hidden="true">↗︎</span></a></section>
+    </main>
+
+    <footer>
+      <div class="footer-cols">
+        <div>
+          <b>That Other Agency</b>
+          <p>Growth, Shopify development, dashboards and websites for brands that sell online. London based, working UK wide.</p>
+          <a href="mailto:hello@thatotheragency.co.uk">hello@thatotheragency.co.uk</a>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div><b>For Shopify brands</b><a href="/growth">Growth support</a><a href="/store-check">Free store check</a><a href="/shopify-development">Shopify development</a><a href="/performance-dashboard">Custom dashboards</a><a href="/demo">Live demo</a><a href="/ad-script-system">Ad scripts</a><a href="/shopify-website-design">Shopify stores</a></div>
+          <div><b>Websites</b><a href="/website-design">Website design</a><a href="/website-design-london">Websites in London</a><a href="/website-design-for-trades">Websites for trades</a><a href="/website-for-plumbers-electricians">Plumbers and electricians</a></div>
+          <div><b>Apps</b><a href="/that-other-dashboard">That Other Dashboard</a><a href="/that-other-dashboard/guides">Guides</a></div>
+          <div><b>Agency</b><a href="/services">All services</a><a href="/work">Work</a><a href="/about">About</a><a href="/blog">Blog</a><a href="https://www.linkedin.com/company/that-other-agency/" target="_blank" rel="noopener">LinkedIn</a><a href="/contact">Book a consultation</a></div>
+        </nav>
+      </div>
+      <p class="footer-giant" aria-hidden="true">that other agency<i>.</i></p>
+      <div class="footer-legal">
+        <p>© <span id="year">2026</span> That Other Agency Ltd. Registered in England and Wales, company number 16799053.</p>
+        <p>London, United Kingdom · <a href="/privacy">Privacy</a></p>
+      </div>
+    </footer>
+
+    <script src="../script.js?v=20261025a" defer></script>
+  </body>
+</html>
